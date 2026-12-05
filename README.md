@@ -30,3 +30,35 @@ Stat_Reliability_Assistant/
 │   └── pipeline.py
 └── tests/
     └── test_core_engine.py
+```
+
+## Setup & Installation
+Clone the repository, create a virtual environment, and install the required packages:
+git clone [https://github.com/Shujah-Butt/Stat_Reliability_Assistant.git](https://github.com/Shujah-Butt/Stat_Reliability_Assistant.git)
+cd Stat_Reliability_Assistant
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+
+## Running Tests & Samples
+Run the unit test suite:
+pytest -v
+
+Run the standalone pipeline demo:
+python -m src.pipeline
+
+Generate the sample dataset (60 rows, 7 cols) and run all three sample analyses (`independent_t-test`,`paired`, and `chi_square`):
+python sample_data/generate_sample.py
+python run_sample.py
+---
+
+### Push the Updated `README.md` to GitHub
+
+After saving `README.md`, run these three commands in your VS Code terminal:
+
+```bash
+git add README.md
+git commit -m "Update README with clone, setup, test, and sample run instructions"
+git push
+```
