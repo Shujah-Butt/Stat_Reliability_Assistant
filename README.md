@@ -48,10 +48,11 @@ pytest -v
 Run the standalone pipeline demo:
 python -m src.pipeline
 
+
 Generate the sample dataset (60 rows, 7 cols) and run all three sample analyses (`independent_t-test`,`paired`, and `chi_square`):
 python sample_data/generate_sample.py
 python run_sample.py
----
+
 
 ### Push the Updated `README.md` to GitHub
 
