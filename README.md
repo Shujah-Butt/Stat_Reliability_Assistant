@@ -28,6 +28,7 @@ Stat_Reliability_Assistant/
 ├── tests/
     └── test_core_engine.py
 ├── .gitignore
+├── app.py
 ├── README.md
 ├── pyproject.toml
 ├── requirements.txt
@@ -64,6 +65,12 @@ python sample_data/generate_sample.py
 python run_sample.py
 ```
 
+Launch the interactive localhost Streamlit app (http://localhost:8501):
+
+```bash
+python -m streamlit run app.py
+```
+
 ### Push the Updated `README.md` to GitHub
 
 After saving `README.md`, run these three commands in your VS Code terminal:
@@ -73,3 +80,4 @@ git add README.md
 git commit -m "Update README with clone, setup, test, and sample run instructions"
 git push
 ```
+
