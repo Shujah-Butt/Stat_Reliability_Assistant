@@ -36,23 +36,29 @@ Stat_Reliability_Assistant/
 Clone the repository, create a virtual environment, and install the required packages:
 git clone [https://github.com/Shujah-Butt/Stat_Reliability_Assistant.git](https://github.com/Shujah-Butt/Stat_Reliability_Assistant.git)
 cd Stat_Reliability_Assistant
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
+```
 
 ## Running Tests & Samples
 Run the unit test suite:
 pytest -v
 
 Run the standalone pipeline demo:
+
+```bash
 python -m src.pipeline
+```
 
 
 Generate the sample dataset (60 rows, 7 cols) and run all three sample analyses (`independent_t-test`,`paired`, and `chi_square`):
+```bash
 python sample_data/generate_sample.py
 python run_sample.py
-
+```
 
 ### Push the Updated `README.md` to GitHub
 
