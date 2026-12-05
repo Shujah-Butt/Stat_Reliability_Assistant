@@ -11,25 +11,27 @@ Rather than relying on fluent natural-language guesses alone, the project pairs 
 
 ```text
 Stat_Reliability_Assistant/
-├── .gitignore
-├── README.md
-├── pyproject.toml
-├── requirements.txt
-├── run_sample.py
+├── .vscode/
+│   ├── settings.json
 ├── sample_data/
 │   ├── generate_sample.py
 │   └── sample_tabular_data.csv
 ├── src/
 │   ├── __init__.py
-│   ├── profiler.py
-│   ├── clarifier.py
 │   ├── assumptions.py
-│   ├── stats_engine.py
-│   ├── verifier.py
+│   ├── clarifier.py
+│   ├── pipeline.py
+│   ├── profiler.py
 │   ├── reporter.py
-│   └── pipeline.py
-└── tests/
+│   ├── stats_engine.py
+│   └── verifier.py
+├── tests/
     └── test_core_engine.py
+├── .gitignore
+├── README.md
+├── pyproject.toml
+├── requirements.txt
+├── run_sample.py
 ```
 
 ## Setup & Installation
@@ -45,7 +47,9 @@ pip install -r requirements.txt
 
 ## Running Tests & Samples
 Run the unit test suite:
+```bash
 pytest -v
+```
 
 Run the standalone pipeline demo:
 
