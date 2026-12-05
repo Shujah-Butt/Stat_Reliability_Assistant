@@ -28,8 +28,8 @@ Stat_Reliability_Assistant/
 ├── tests/
     └── test_core_engine.py
 ├── .gitignore
-├── app.py
 ├── README.md
+├── app.py
 ├── pyproject.toml
 ├── requirements.txt
 ├── run_sample.py
